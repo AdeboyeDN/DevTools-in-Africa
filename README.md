@@ -23,5 +23,4 @@
 | APIToolkit | The API Developer's Toolbox!        | [Anthony Alaribe](https://twitter.com/tonialaribe) | Unknown | [Click](https://apitoolkit.io/)      |
 | Brimble    | Deploy websites, faster             | [David Muritala](https://www.linkedin.com/posts/muritala-david-ab8019189), [Abraham Ugbeshe](https://klef.dev/)   | Unknown | [Click](https://brimble.io) |
 | IdentityPass | Compliance and security infrastructure for Emerging Markets | [Lanre Ogungbe](https://twitter.com/lanreogungbe), [Ebuka David Obi](https://twitter.com/ObiEbukaDavid), [Niyi Adegboye](https://www.linkedin.com/in/adegboyehenry/) | Seed | [Click](https://myidentitypass.com) |
-| ReMynd | Local photographic memory for your Mac and your AI agents. | - | - | [remyndai.com](https://remyndai.com) |
 | vetaCloud  | vetaCloud is a cloud service that allows developers to upload files (images, videos, documents) safely and seamlessly! | [Unknown](#) | Unknown | [Click](vetacloud.com) |
